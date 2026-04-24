@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 2e7a8979219e6dc42b3359d6a0f2107e
+  - enabled: 1
+    path: Assets/Scenes/Drone-Buzzer.unity
+    guid: ddfc9fa380c6b2a4a837d293521bf1af
+  - enabled: 1
+    path: Assets/Scenes/Drone-Parrot.unity
+    guid: 9f1bafe47c3086c469a2f7c9050deacf
+  - enabled: 1
+    path: Assets/Scenes/Drone-Phantom.unity
+    guid: cca588d899effeb4786f4d7fb68f893c
+  - enabled: 1
+    path: Assets/Scenes/Drone-Racer.unity
+    guid: 1384aaa7a55f74516b500852dd4a022d
+  - enabled: 1
+    path: Assets/Scenes/Drone-Splinter.unity
+    guid: bbcc6c88fc720ca47a0cd3524d4ddea1
+  - enabled: 1
+    path: Assets/Scenes/SimModeSelector.unity
+    guid: d16ddd453a2a41e49a5ee109524e0c2c
+  - enabled: 1
+    path: Assets/Scenes/DroneDemo.unity
+    guid: e24148e969ac77c49ae63886b78b4326
+  m_configObjects: {}

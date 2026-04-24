@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 321fc18c79c3a9b4db1a2a9952e732b8, type: 3}
+  m_Name: TrainingCatalog
+  m_EditorClassIdentifier: 
+  _levels:
+  - Id: level_1
+    DisplayName: "\u8BAD\u7EC3\u573A\u5730 1"
+    SceneName: Drone-Buzzer
+    Description: "\u57FA\u7840\u64CD\u63A7\u8BAD\u7EC3\u3002"
+  - Id: level_2
+    DisplayName: "\u8BAD\u7EC3\u573A\u5730 2"
+    SceneName: Drone-Parrot
+    Description: "\u7B2C\u4E8C\u9636\u6BB5\u8BAD\u7EC3\u3002"
+  - Id: level_3
+    DisplayName: "\u8BAD\u7EC3\u573A\u5730 3"
+    SceneName: Drone-Phantom
+    Description: "\u7B2C\u4E09\u9636\u6BB5\u8BAD\u7EC3\u3002"
+  - Id: level_4
+    DisplayName: "\u8BAD\u7EC3\u573A\u5730 4"
+    SceneName: Drone-Racer
+    Description: "\u7B2C\u56DB\u9636\u6BB5\u8BAD\u7EC3\u3002"
+  - Id: level_5
+    DisplayName: "\u8BAD\u7EC3\u573A\u5730 5"
+    SceneName: Drone-Splinter
+    Description: "\u7B2C\u4E94\u9636\u6BB5\u8BAD\u7EC3\u3002"
+  _drones:
+  - Id: drone_buzzer
+    DisplayName: Buzzer
+    Prefab: {fileID: 1240527568958712, guid: bf039202b2842e54da336f031acf9908, type: 3}
+    Description: "\u9002\u5408\u57FA\u7840\u5165\u95E8\u8BAD\u7EC3\u3002"
+  - Id: drone_parrot
+    DisplayName: Parrot
+    Prefab: {fileID: 1240527568958712, guid: acb0db5253838cf4aaa72ce47ac721cc, type: 3}
+    Description: "\u673A\u4F53\u7D27\u51D1\uFF0C\u9002\u5408\u7EC6\u81F4\u64CD\u63A7\u3002"
+  - Id: drone_phantom
+    DisplayName: Phantom
+    Prefab: {fileID: 1240527568958712, guid: 3d4d119d032d21d45952d91948fd28c1, type: 3}
+    Description: "\u7ECF\u5178\u5916\u89C2\uFF0C\u9002\u5408\u901A\u7528\u8BAD\u7EC3\u3002"
+  - Id: drone_racer
+    DisplayName: Racer
+    Prefab: {fileID: 1240527568958712, guid: 666dd2b4392f0714eac49637de3da8f3, type: 3}
+    Description: "\u7ADE\u901F\u98CE\u683C\uFF0C\u9002\u5408\u9AD8\u901F\u7A7F\u8D8A\u8BAD\u7EC3\u3002"
